@@ -1,6 +1,11 @@
 body{
     background-image: url(./img/ek.jpg);
-h2{
+h1{
+    text-align: center;
+    background-color: cyan;
+    color:orange;
+}
+    h2{
     background-color: purple;
     color:greenyellow
 }
